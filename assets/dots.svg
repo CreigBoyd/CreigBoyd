@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 24" role="img" aria-label="Four colored dots">
+  <style>.d { animation: pulse 2.6s ease-in-out infinite; } .b { animation-delay: .35s; } .c { animation-delay: .7s; } .e { animation-delay: 1.05s; }
+  @keyframes pulse { 0%, 100% { opacity: .45; } 50% { opacity: 1; } } @media (prefers-reduced-motion: reduce) { .d { animation: none; } }</style>
+  <circle class="d" cx="24" cy="12" r="6" fill="#419d78"/><circle class="d b" cx="48" cy="12" r="6" fill="#e0a458"/><circle class="d c" cx="72" cy="12" r="6" fill="#d9594c"/><circle class="d e" cx="96" cy="12" r="6" fill="#4da6c0"/>
+</svg>

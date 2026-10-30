@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" role="img" aria-labelledby="t d">
+  <title id="t">Creig Boyd Jr. (603D)</title>
+  <desc id="d">Deep code, dark design, no shortcuts. Web builder, carpenter and maintenance tradesman in Massachusetts.</desc>
+  <defs>
+    <linearGradient id="name" x1="0" x2="1" y1="0" y2="0"><stop offset="0" stop-color="#2bb3b8"/><stop offset="1" stop-color="#00e0d9"/></linearGradient>
+    <radialGradient id="glow" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#00e0d9" stop-opacity=".20"/><stop offset="1" stop-color="#00e0d9" stop-opacity="0"/></radialGradient>
+    <linearGradient id="scan" x1="0" x2="1" y1="0" y2="0"><stop offset="0" stop-color="#00e0d9" stop-opacity="0"/><stop offset=".5" stop-color="#00e0d9" stop-opacity=".10"/><stop offset="1" stop-color="#00e0d9" stop-opacity="0"/></linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#ffffff" stroke-opacity=".045"/></pattern>
+    <clipPath id="clip"><rect width="1200" height="320" rx="18"/></clipPath>
+  </defs>
+  <style>
+    .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, "DejaVu Sans Mono", monospace; }
+    .sans { font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; }
+    .slab { font-family: "Roboto Slab", Rockwell, "Courier New", Georgia, serif; font-weight: 700; }
+    .glow { animation: drift 16s ease-in-out infinite alternate; }
+    .scan { animation: sweep 8s linear infinite; }
+    .d { animation: pulse 2.6s ease-in-out infinite; }
+    .d2 { animation-delay: .35s; } .d3 { animation-delay: .7s; } .d4 { animation-delay: 1.05s; }
+    .cursor { animation: blink 1.1s steps(1) infinite; }
+    .line { opacity: 0; animation: cycle 15s linear infinite; }
+    .l2 { animation-delay: 5s; } .l3 { animation-delay: 10s; }
+    @keyframes drift { from { transform: translateX(-260px); } to { transform: translateX(120px); } }
+    @keyframes sweep { from { transform: translateX(0); } to { transform: translateX(1500px); } }
+    @keyframes pulse { 0%, 100% { opacity: .5; } 50% { opacity: 1; } }
+    @keyframes blink { 0%, 49% { opacity: 1; } 50%, 100% { opacity: 0; } }
+    @keyframes cycle { 0% { opacity: 0; } 3% { opacity: 1; } 30% { opacity: 1; } 34% { opacity: 0; } 100% { opacity: 0; } }
+    @media (prefers-reduced-motion: reduce) {
+      .glow, .scan, .d, .cursor, .line { animation: none; }
+      .l1 { opacity: 1; } .l2, .l3 { display: none; }
+    }
+  </style>
+  <g clip-path="url(#clip)">
+    <rect width="1200" height="320" fill="#171a19"/>
+    <rect width="1200" height="320" fill="url(#grid)"/>
+    <circle class="glow" cx="900" cy="150" r="270" fill="url(#glow)"/>
+    <rect class="scan" x="-320" y="0" width="320" height="320" fill="url(#scan)"/>
+    <g>
+      <circle class="d d1" cx="76" cy="62" r="7" fill="#419d78"/><circle class="d d2" cx="104" cy="62" r="7" fill="#e0a458"/>
+      <circle class="d d3" cx="132" cy="62" r="7" fill="#d9594c"/><circle class="d d4" cx="160" cy="62" r="7" fill="#4da6c0"/>
+    </g>
+    <text class="mono" x="196" y="68" font-size="19" letter-spacing="3" fill="#e0a458">603D  //  DEEP CODE  //  DARK DESIGN</text>
+    <text class="slab" x="70" y="166" font-size="72" fill="url(#name)">CREIG BOYD JR.<tspan class="cursor" fill="#00e0d9">&#9612;</tspan></text>
+    <g class="sans" font-size="29" fill="#dddddd">
+      <text class="line l1" x="72" y="226">Deep code. Dark design. No shortcuts.</text>
+      <text class="line l2" x="72" y="226">20+ years in the trades. Now building websites the same way.</text>
+      <text class="line l3" x="72" y="226">Fast. Accessible. Private by default.</text>
+    </g>
+    <text class="sans" x="72" y="282" font-size="18" letter-spacing="1" fill="#9aa19e">web builder  &#183;  carpenter  &#183;  maintenance tradesman  &#183;  massachusetts</text>
+  </g>
+  <rect x=".5" y=".5" width="1199" height="319" rx="17.5" fill="none" stroke="#ffffff" stroke-opacity=".14"/>
+</svg>
