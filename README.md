@@ -43,6 +43,19 @@ I build with an AI pair-programmer and check everything with automated tests.
 - Writing and reviewing the home-repair guides at [Kitchen Table Fix](https://kitchentablefix.com)
 - Building custom websites for tradespeople at [TheHandyDev](https://thehandydev.com)
 - Running [PrimeFix Solutions](https://primefix.vip): home repair and seasonal maintenance in Essex County, MA
+- Launching [Molten](https://thehandydev.com/premium-templates/), a premium website template for welding shops
+
+## `templates`
+
+Free website templates for trades businesses: plain HTML, CSS and JS with a PHP contact form, and no build step. Fork one, put in your business details, upload it.
+
+| Template | Built for | Try it |
+| --- | --- | --- |
+| [Workbench](https://github.com/CreigBoyd/workbench-website-template) | Handymen and general contractors | [Live demo](https://thehandydev.com/free-template/demo/) |
+| [Copperline](https://github.com/CreigBoyd/copperline-plumber-website-template) | Plumbers | [Live demo](https://thehandydev.com/free-templates/copperline/demo/) |
+| [PrimeFix Electric](https://github.com/CreigBoyd/primefix-electrician-website-template) | Electricians | [Live demo](https://thehandydev.com/free-templates/primefix/demo/) |
+
+Need more than a free starter? The **[premium templates at TheHandyDev](https://thehandydev.com/premium-templates/)** go further. The newest, **Molten**, is built for welding and fabrication shops, with a live theme studio, a quote estimator and a WebGL hero. It's 25% off with code `MOLTENLAUNCH` until December 24.
 
 ## `projects`
 
